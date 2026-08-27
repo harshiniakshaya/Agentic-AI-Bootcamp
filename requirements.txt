@@ -31,3 +31,4 @@ openai
 langgraph-cli[inmem]
 # pip install -U "langgraph-cli[inmem]"
 tiktoken
+pageindex
