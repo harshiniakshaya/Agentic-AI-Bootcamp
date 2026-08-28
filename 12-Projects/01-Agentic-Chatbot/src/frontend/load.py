@@ -31,6 +31,6 @@ class LoadStreamlitUI:
                 if not self.user_controls["GROQ_API_KEY"]:
                     st.warning("Please enter your Groq API key to proceed!")
 
-            self.user_controls["seleted_usecase"] = st.selectbox("Select Usecase", usecase_options)
+            self.user_controls["selected_usecase"] = st.selectbox("Select Usecase", usecase_options)
 
         return self.user_controls
