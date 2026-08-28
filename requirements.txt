@@ -32,3 +32,5 @@ langgraph-cli[inmem]
 # pip install -U "langgraph-cli[inmem]"
 tiktoken
 pageindex
+litellm
+langchain-litellm
