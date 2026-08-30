@@ -34,3 +34,4 @@ tiktoken
 pageindex
 litellm
 langchain-litellm
+tavily
