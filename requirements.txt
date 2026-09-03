@@ -39,3 +39,5 @@ watchdog
 uvicorn
 langchain-mcp-adapters
 mcp
+deepagents
+langchain_quickjs
