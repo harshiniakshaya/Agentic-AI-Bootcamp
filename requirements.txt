@@ -37,3 +37,5 @@ langchain-litellm
 tavily
 watchdog
 uvicorn
+langchain-mcp-adapters
+mcp
